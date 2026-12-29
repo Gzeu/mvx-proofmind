@@ -211,7 +211,7 @@
     "@multiversx/sdk-dapp": "^2.33.3",
     "@multiversx/sdk-web-wallet-provider": "^4.2.0",
     "@multiversx/sdk-wallet-connect-provider": "^3.1.0",
-    "@multiversx/sdk-extension-provider": "^2.1.0",
+    "@multiversx/sdk-extension-provider": "^3.0.0",
     "@multiversx/sdk-hw-provider": "^3.1.0",
     "@multiversx/sdk-network-providers": "^3.2.0",
     "mindsdb-js-sdk": "^4.31.0",
