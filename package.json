@@ -242,7 +242,7 @@
     "redis": "^4.7.0",
     "ioredis": "^5.4.1",
     "mongodb": "^6.9.0",
-    "mongoose": "^8.7.1",
+    "mongoose": "^9.13.6",
     "prisma": "^5.20.0",
     "@prisma/client": "^5.20.0",
     "graphql": "^16.9.0",
